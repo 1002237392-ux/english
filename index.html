@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ورقة عمل إبداعية - Present Simple</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #4A90E2;
+            --secondary: #FF9800;
+            --bg-color: #F4F7FC;
+            --text-dark: #333;
+            --text-light: #fff;
+            --card-bg: #ffffff;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-dark);
+            margin: 0;
+            padding: 20px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: var(--card-bg);
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+            padding: 40px;
+            overflow: hidden;
+        }
+
+        /* Header Styles */
+        header {
+            text-align: center;
+            border-bottom: 3px dashed var(--primary);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        .logo {
+            max-width: 150px;
+            margin-bottom: 15px;
+        }
+
+        .worksheet-info {
+            display: flex;
+            justify-content: space-between;
+            background: #eaf2fb;
+            padding: 15px 25px;
+            border-radius: 10px;
+            margin-top: 20px;
+            font-weight: 600;
+        }
+
+        .info-item span {
+            color: var(--primary);
+        }
+
+        /* Titles */
+        h1, h2, h3 {
+            color: var(--primary);
+        }
+
+        h1 { font-weight: 800; }
+        
+        .english-text {
+            font-family: 'Poppins', sans-serif;
+            direction: ltr;
+            text-align: left;
+        }
+
+        /* Sections */
+        .section-box {
+            background: #fff;
+            border: 2px solid #eef2f5;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+            transition: transform 0.2s;
+        }
+
+        .section-box:hover {
+            transform: translateY(-2px);
+            border-color: var(--primary);
+        }
+
+        .task-badge {
+            display: inline-block;
+            background: var(--secondary);
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            margin-bottom: 15px;
+        }
+
+        /* Interactive Element Styles */
+        .interactive-builder {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 20px;
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        select, button, textarea {
+            font-family: inherit;
+            padding: 10px 15px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 1rem;
+        }
+
+        button {
+            background: var(--primary);
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: 600;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background: #357ABD;
+        }
+
+        #story-output {
+            min-height: 80px;
+            background: #eef2f5;
+            border-radius: 8px;
+            padding: 15px;
+            font-family: 'Poppins', sans-serif;
+            direction: ltr;
+            text-align: left;
+            font-size: 1.1rem;
+            color: var(--primary);
+        }
+
+        /* Writing Area */
+        .writing-area {
+            width: 100%;
+            min-height: 150px;
+            box-sizing: border-box;
+            direction: ltr;
+            text-align: left;
+            font-family: 'Poppins', sans-serif;
+            border: 2px solid #eef2f5;
+            resize: vertical;
+        }
+
+        /* Rubric Table */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: var(--primary);
+            color: white;
+        }
+
+        tr:nth-child(even) { background-color: #f9f9f9; }
+
+        /* Reflection */
+        .emojis {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            font-size: 3rem;
+            margin-top: 20px;
+        }
+
+        .emoji {
+            cursor: pointer;
+            transition: transform 0.2s, filter 0.2s;
+            filter: grayscale(100%);
+        }
+
+        .emoji.active, .emoji:hover {
+            transform: scale(1.2);
+            filter: grayscale(0%);
+        }
+
+        @media print {
+            body { background: white; }
+            .container { box-shadow: none; padding: 0; }
+            button { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <img src="https://i.postimg.cc/26jnR4Q1/sml-byt-hspr.png" alt="شعار المدرسة" class="logo">
+        <h1>ورقة عمل إبداعية - التقييم البديل</h1>
+        
+        <div class="worksheet-info">
+            <div class="info-item">المعلمة: <span>سماح خميس</span></div>
+            <div class="info-item">الصف: <span>السابع</span></div>
+            <div class="info-item">المادة: <span>اللغة الإنجليزية</span></div>
+            <div class="info-item">الموضوع: <span>Present Simple</span></div>
+        </div>
+    </header>
+
+    <section class="section-box">
+        <span class="task-badge">مقدمة المهمة</span>
+        <h2>مرحباً بك أيها المبدع الصغير! 🌟</h2>
+        <p>في هذه المهمة، سنقوم بتطبيق ما تعلمناه عن <strong>(Present Simple)</strong>. ستلعب دور مخرج وكاتب ليوميات شخصية مشهورة أو شخصية خيالية من ابتكارك. تذكر أننا نستخدم المضارع البسيط للتحدث عن العادات والروتين اليومي.</p>
+        <div class="english-text">
+            <p><strong>Your Mission:</strong> Apply your knowledge of the Present Simple tense to build sentences and write a creative paragraph about a daily routine.</p>
+        </div>
+    </section>
+
+    <section class="section-box">
+        <span class="task-badge">النشاط الأول: التطبيق التفاعلي</span>
+        <h2>1. صانع الروتين التفاعلي (Interactive Routine Builder)</h2>
+        <p>اختر الفاعل والفعل المناسبين لتكوين جمل صحيحة تصف روتين شخصيتك. لاحظ كيف يتغير الفعل بناءً على الفاعل!</p>
+        
+        <div class="english-text interactive-builder">
+            <select id="subject">
+                <option value="">-- Subject --</option>
+                <option value="I">I</option>
+                <option value="My superhero">My superhero</option>
+                <option value="We">We</option>
+                <option value="She">She</option>
+                <option value="They">They</option>
+            </select>
+
+            <select id="verb">
+                <option value="">-- Action --</option>
+                <option value="wake/wakes up early">wake/wakes up early</option>
+                <option value="eat/eats a big breakfast">eat/eats a big breakfast</option>
+                <option value="fly/flies to school">fly/flies to school</option>
+                <option value="play/plays video games">play/plays video games</option>
+                <option value="save/saves the world">save/saves the world</option>
+            </select>
+
+            <button onclick="addSentence()">Add to Routine ➕</button>
+        </div>
+        
+        <div id="story-output"><em>Your generated routine will appear here...</em></div>
+    </section>
+
+    <section class="section-box">
+        <span class="task-badge">النشاط الثاني: الإبداع والإنتاج</span>
+        <h2>2. كتابة السيناريو (Creative Writing)</h2>
+        <p>الآن، استخدم خيالك! اكتب فقرة (4-6 جمل) باللغة الإنجليزية تصف فيها الروتين اليومي لشخصيتك المفضلة. تأكد من استخدام <strong>Present Simple</strong> بشكل صحيح.</p>
+        <div class="english-text">
+            <p><em>Example: Spider-Man usually wakes up at 6:00 AM. He eats pizza for breakfast...</em></p>
+            <textarea class="writing-area" placeholder="Write your creative paragraph here..."></textarea>
+        </div>
+    </section>
+
+    <section class="section-box">
+        <span class="task-badge">سلم التقدير (Rubric)</span>
+        <h2>كيف سيتم تقييم عملك؟</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>المعيار (Criteria)</th>
+                    <th>ممتاز (4) 🌟</th>
+                    <th>جيد جداً (3) ⭐</th>
+                    <th>جيد (2) 👍</th>
+                    <th>يحتاج تحسين (1) 💡</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>القواعد (Grammar)</strong><br>استخدام Present Simple</td>
+                    <td>استخدام دقيق جداً (s/es) بدون أخطاء.</td>
+                    <td>استخدام جيد مع خطأ أو خطأين بسيطين.</td>
+                    <td>أخطاء متعددة لكن الفكرة واضحة.</td>
+                    <td>أخطاء كثيرة تعيق فهم الجمل.</td>
+                </tr>
+                <tr>
+                    <td><strong>الإبداع (Creativity)</strong><br>الأفكار والمفردات</td>
+                    <td>أفكار مبتكرة جداً ومفردات غنية وممتعة.</td>
+                    <td>أفكار واضحة ومفردات مناسبة.</td>
+                    <td>أفكار تقليدية ومفردات بسيطة.</td>
+                    <td>أفكار غير واضحة ومفردات محدودة.</td>
+                </tr>
+                <tr>
+                    <td><strong>اكتمال المهمة (Task Completion)</strong></td>
+                    <td>كتابة 4-6 جمل كاملة ومترابطة.</td>
+                    <td>كتابة 3-4 جمل مترابطة.</td>
+                    <td>كتابة جملتين إلى ثلاث.</td>
+                    <td>كتابة أقل من جملتين.</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="section-box">
+        <span class="task-badge">التأمل الذاتي</span>
+        <h2>كيف شعرت أثناء إنجاز هذه المهمة؟</h2>
+        <p style="text-align: center;">اختر الوجه الذي يعبر عن تجربتك:</p>
+        <div class="emojis">
+            <span class="emoji" onclick="selectEmoji(this)" title="كانت سهلة وممتعة!">🤩</span>
+            <span class="emoji" onclick="selectEmoji(this)" title="فهمت القاعدة ولكن احتجت بعض التركيز">😊</span>
+            <span class="emoji" onclick="selectEmoji(this)" title="واجهت بعض الصعوبة">🤔</span>
+        </div>
+    </section>
+
+</div>
+
+<script>
+    // JavaScript for Interactive Routine Builder
+    let generatedSentences = [];
+
+    function addSentence() {
+        const subject = document.getElementById('subject').value;
+        const verbOption = document.getElementById('verb').value;
+        
+        if (!subject || !verbOption) {
+            alert("Please select both a Subject and an Action!");
+            return;
+        }
+
+        // Logic to apply Present Simple rules based on subject
+        let finalVerb = "";
+        const verbs = verbOption.split('/'); // e.g., ["wake", "wakes up early"]
+        const baseVerb = verbs[0];
+        const sVerb = verbs[1];
+
+        const singularSubjects = ["My superhero", "She", "He", "It"];
+        
+        if (singularSubjects.includes(subject)) {
+            finalVerb = sVerb;
+        } else {
+            // Reconstruct the rest of the sentence for base verb
+            let restOfSentence = sVerb.split(' ').slice(1).join(' ');
+            finalVerb = baseVerb + (restOfSentence ? " " + restOfSentence : "");
+        }
+
+        const newSentence = `${subject} ${finalVerb}.`;
+        generatedSentences.push(newSentence);
+        
+        updateStoryOutput();
+        
+        // Reset selections
+        document.getElementById('subject').value = "";
+        document.getElementById('verb').value = "";
+    }
+
+    function updateStoryOutput() {
+        const outputDiv = document.getElementById('story-output');
+        if (generatedSentences.length > 0) {
+            outputDiv.innerHTML = generatedSentences.join(" ");
+        }
+    }
+
+    // JavaScript for Emoji Reflection
+    function selectEmoji(element) {
+        const emojis = document.querySelectorAll('.emoji');
+        emojis.forEach(emp => emp.classList.remove('active'));
+        element.classList.add('active');
+    }
+</script>
+
+</body>
+</html>
